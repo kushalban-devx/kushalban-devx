@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=kushalban-devx&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20document%20chat%20that%20actually%20finds%20the%20answer&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=Hi%2C%20I'm%20kushalban-devx%20%F0%9F%91%8B&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20developer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20learner&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/kushalban-devx">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+AI+chat+over+your+documents;Exploring+RAG%2C+chunking+%26+embeddings;Measuring+what+works%2C+not+guessing;Learning+in+public+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&lines=Turning+ideas+into+small+projects;Python+%C2%B7+JavaScript+%C2%B7+SQL;Learning+something+new+every+week;Learning+in+public+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,20 +18,21 @@
 
 ### 👋 About me
 
-- 🔭 Building a **document chat assistant**: upload a PDF, parse it, and ask questions inside or outside the document
-- 🧪 Currently digging into **how chunking affects retrieval**, and measuring it instead of guessing
-- 🌱 Learning RAG, embeddings and semantic search, and sharing the notes as I go
-- 💡 Ask me about: reading research papers and turning them into working experiments
+- 🔭 Building small projects across **web, tools and data**
+- 🌱 Currently learning: new frameworks, testing, and writing better documentation
+- 📚 I read research papers and turn them into small, working experiments
+- 💬 Ask me about: **Python, Flask and SQLite**
+- 📫 Reach me through GitHub for now
 
 ### 🛠️ Tech I use
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-### 🚀 Featured project
+### 🚀 Projects
 
 <table>
 <tr>
@@ -39,17 +40,15 @@
 
 #### 🧩 [PDF Chunk Lab](https://github.com/kushalban-devx/pdf-chunk-lab)
 
-See exactly how a PDF becomes chunks, vectors and search results, and benchmark chunking methods on your own questions.
+A local tool that shows how a PDF is split into chunks and searched, and benchmarks different splitting methods on your own questions.
 
-`paragraph` · `sentence` · `fixed-size` · `heading-aware` · `LumberChunker (LLM)`
-
-**What's inside:** a 2D chunk map, all 384 embedding numbers, a similarity grid, semantic search, and a benchmark page with Recall@k and MRR. Everything runs locally.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask) ![Embeddings](https://img.shields.io/badge/bge--small-8A2BE2?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </td>
 </tr>
 </table>
+
+More projects coming soon. 🚧
 
 ---
 
